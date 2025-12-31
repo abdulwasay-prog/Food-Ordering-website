@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- page name  -->
+    <title>Feane</title>
+    <!-- Boot strap CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Google Fonts Link -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="stylesheet/style.css">
+
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <div>
+        <div class="background-container">
+            <nav class="navbar navbar-expand-lg navbar-light" style="background: transparent sticky-top">
+                <div class="container">
+                    <a class="navbar-brand" href="#">Feane</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home">HOME</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#menu-card">MENU</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about-sec">ABOUT</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#book-order">BOOK TABLE</a>
+                            </li>
+                        </ul>
+                        <div class="navbar-icons d-flex align-items-center me-3">
+                            <i class="bi bi-person mx-2"></i>
+                            <i class="bi bi-cart mx-2"></i>
+                            <i class="bi bi-search mx-2"></i>
+                        </div>
+                        <button type="button" class="btn order-btn">Order Online</button>
+                    </div>
+                </div>
+            </nav>
+            <section class="hero-section" id="home">
+                <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="container py-5">
+                                <div class="row align-items-center">
+                                    <div class="col-md-6">
+                                        <h1>Fast Food Restaurant</h1>
+                                        <p>
+                                            Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente
+                                            ad mollitia laborum quam quisquam esse error unde.
+                                        </p>
+                                        <button type="button" class=" btn order-btn">Order Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-indicators" id="hero slider">
+                            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0"
+                                class="active indicator-yellow"></button>
+                            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div>
+        <section class="offer_section layout_padding-bottom">
+            <div class="container" id="offer_section">
+                <div class="row justify-content-center g-4">
+                    <div class="col-md-4 d-flex justify-content-center">
+                        <div class="box w-100">
+                            <div class="img-box2">
+                                <img src="images/o1.jpg" alt="Offers">
+                            </div>
+                            <div class="detail-box">
+                                <h5>Tasty Thursdays</h5>
+                                <h6><span>20%</span> Off</h6>
+                                <button type="button" class=" btn order-btn" title="Classic Beef Burger
+                                                                                     1. Cheese Burger
+                                                                                     2. Chicken Burger
+                                                                                     3. Veggie Burger
+                                                                                     4. Spicy Jalapeño Burger
+                                                                                     5.BBQ Smokehouse Burger">Order Now
+                                    🛒</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 d-flex justify-content-center">
+                        <div class="box w-100">
+                            <div class="img-box2">
+                                <img src="images/o2.jpg" alt="Offers">
+                            </div>
+                            <div class="detail-box">
+                                <h5>Tasty Thursdays</h5>
+                                <h6><span>20%</span> Off</h6>
+                                <button type="button" class=" btn order-btn">Order Now 🛒</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div>
+        <div id="menu-card">
+            <section class="menu-section py-5">
+                <div class="container text-center mb-4">
+                    <h3 class="menu-title">Our Menu</h3>
+                </div>
+                <div class="container text-center mb-4">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Burger</button>
+                    <button class="filter-btn">Pizza</button>
+                    <button class="filter-btn">Pasta</button>
+                    <button class="filter-btn">Fries</button>
+                </div>
+                <!-- Card 1 -->
+                <div class="container">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f1-image.png" alt="" height="130" title="tooltip">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Pizza</h5>
+                                    <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$20</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card2 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f2image.png" alt="" heigt="100">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Burger</h5>
+                                    <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$15</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- crad3 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f3image.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Pizza</h5>
+                                    <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$17</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card4 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f4image.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Pasta</h5>
+                                    <p>
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque</p>
+                                    <div class="price-row">
+                                        <span>$18</span>
+                                        <button type="button" class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card5 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f5image.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Burger</h5>
+                                    <p>
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$10</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card6 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f6.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Pizza</h5>
+                                    <p>
+
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque</p>
+                                    <div class="price-row">
+                                        <span>$15</span>
+                                        <button type="button" class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card7 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f7.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Tasty Burger</h5>
+                                    <p>
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$12</span>
+                                        <button type="button" class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card8 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f8.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Tasty Burger</h5>
+                                    <p>
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque.</p>
+                                    <div class="price-row">
+                                        <span>$14</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card9 -->
+                        <div class="col-md-4">
+                            <div class="menu-card">
+                                <div class="img-box">
+                                    <img src="images/f9.png" alt="">
+                                </div>
+                                <div class="content-box">
+                                    <h5>Delicious Pasta</h5>
+                                    <p>
+                                        Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam
+                                        voluptatem
+                                        repellendus sed eaque</p>
+                                    <div class="price-row">
+                                        <span>$10</span>
+                                        <button class="cart-btn">🛒</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <div>
+        <div style="background-color:#222831;">
+            <div class="container" id="about-sec">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <img src="images/about-img.png" alt="About Us" class="img-fluid rounded" height="330px"
+                            width="450.75px">
+                    </div>
+
+                    <div class="col-md-6">
+                        <h1>We Are Feane</h1>
+                        <p>
+                            Welcome to Feane, your number one source for all things fast food. We're
+                            dedicated to providing you the very best of burgers, fries, and more, with an emphasis
+                            on
+                            quality, customer service, and uniqueness.
+                        </p>
+                        <p>
+                            Founded in 2020, Feane has come a long way from its beginnings. When we first started
+                            out,
+                            our passion for delicious food drove us to start our own business.
+                        </p>
+
+                        <a href="" type="button" class="btn order-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <form>
+        <div id="book-table">
+            <div class="heading-container">
+                <h3>
+                    Book A table
+                </h3>
+            </div>
+            <section id="book-order" class="py-5">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="phone" class="form-label">Phone</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number"
+                            required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="role" class="form-label">Date/Timings</label>
+                        <select class="form-select" id="role" required>
+                            <option value="Select date/time" selected disabled>Select Date/Time
+                            </option>
+                            <option value="Morning">Morning (8:00 - 12:00)</option>
+                            <option value="Afternoon">Afternoon (1:00 - 5:00)</option>
+                            <option value="Evening">Evening (6:00 - 9:00)</option>
+                            <option value="weekend-1">Weekend (8:00 - 9:00)</option>
+                            <option value="weekend-2">Weekend (10:00 - 14:00)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="members" class="form-label">Book Order Time</label>
+                        <select class="form-select" id="members" required>
+                            <option value="" selected disabled>Select Members</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                        </select>
+                        <button type="button" class="btn order-btn">Submit Order</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </form>
+
+
+    <div>
+        <section class="testimonial-section">
+            <div class="container">
+                <h2 class="section-title">What Says Our Customers</h2>
+
+                <div class="row justify-content-center mt-5">
+
+                    <div class="col-md-5">
+                        <div class="review-box">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+                            <h5>Mike Hamell</h5>
+                            <small>magna aliqua</small>
+                        </div>
+
+                        <div class="review-img">
+                            <img src="images/client2.jpg" alt="client" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-5">
+                        <div class="review-box">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+                            <h5>Moana Michell</h5>
+                            <small>magna aliqua</small>
+                        </div>
+
+                        <div class="review-img">
+                            <img src="images/client1.jpg" alt="client" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="arrow-container">
+                    <div class="arrow-btn">r</div>
+                    <div class="arrow-btn"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div>
+        <footer class="footer_section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 footer-col">
+                        <div class="footer_contact">
+                            <h4>
+                                Contact Us
+                            </h4>
+                            <div class="contact_link_box">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                <span>
+                                    Location
+                                </span>
+                                <br>
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    Call +01 1234567890
+                                </span>
+                                <br>
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                                <span>
+                                    demo@gmail.com
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 footer-col">
+                        <div class="footer_detail">
+                            <h4>Feane</h4>
+                            <a href="" class="footer-logo">
+                            </a>
+                            <p>
+                                Necessary, making this the first true generator on the Internet. It uses a
+                                dictionary of
+                                over 200 Latin words, combined with
+                            </p>
+                            <div class="footer_social">
+                                <a href="">
+                                    <i class="fa fa-facebook" aria-hidden="true"></i>
+                                </a>
+                                <a href="">
+                                    <i class="fa fa-twitter" aria-hidden="true"></i>
+                                </a>
+                                <a href="">
+                                    <i class="fa fa-linkedin" aria-hidden="true"></i>
+                                </a>
+                                <a href="">
+                                    <i class="fa fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a href="">
+                                    <i class="fa fa-pinterest" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 footer-col">
+                        <h4>
+                            Opening Hours
+                        </h4>
+                        <p>
+                            Everyday
+                        </p>
+                        <p>
+                            10.00 Am -10.00 Pm
+                        </p>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p>
+                        &copy; <span id="displayYear"></span> All Rights Reserved By
+                        <a href="https://html.design/">Free Html Templates</a><br><br>
+                        &copy; <span id="displayYear"></span> Distributed By
+                        <a href="https://themewagon.com/" target="_blank">ThemeWagon</a>
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
